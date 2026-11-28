@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Ateliê | Forminhas, lembrancinhas, folheados e semijoias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu">
+    <a href="#inicio" class="menu-marca">Aurora Ateliê</a>
+    <div class="menu-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#ocasioes">Ocasiões</a>
+      <a href="#encomendar">Como encomendar</a>
+      <a href="#duvidas">Dúvidas</a>
+    </div>
+    <a href="#contato" class="btn-cta btn-pequeno">Fazer pedido</a>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <div class="hero-conteudo">
+      <h1>Detalhes que brilham em cada celebração.</h1>
+      <p class="hero-texto">Forminhas para doces, lembrancinhas de festa, folheados e semijoias, escolhidos com carinho para o seu momento especial.</p>
+      <div class="hero-botoes">
+        <a href="#produtos" class="btn-cta">Ver produtos</a>
+        <a href="#contato" class="btn-contorno">Falar no WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-moldura">
+      <img src="fotos/Aurora.jpg" alt="Peças do Aurora Ateliê" onerror="this.remove()">
+    </div>
+  </header>
+
+  <section class="faixa" aria-label="Linhas da loja">
+    <div class="faixa-trilho">
+      <div class="faixa-grupo">
+        <p>Forminhas para doces</p>
+        <p>Lembrancinhas de festa</p>
+        <p>Folheados</p>
+        <p>Semijoias</p>
+      </div>
+      <div class="faixa-grupo" aria-hidden="true">
+        <p>Forminhas para doces</p>
+        <p>Lembrancinhas de festa</p>
+        <p>Folheados</p>
+        <p>Semijoias</p>
+      </div>
+      <div class="faixa-grupo" aria-hidden="true">
+        <p>Forminhas para doces</p>
+        <p>Lembrancinhas de festa</p>
+        <p>Folheados</p>
+        <p>Semijoias</p>
+      </div>
+      <div class="faixa-grupo" aria-hidden="true">
+        <p>Forminhas para doces</p>
+        <p>Lembrancinhas de festa</p>
+        <p>Folheados</p>
+        <p>Semijoias</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contagem" aria-label="Contagem regressiva">
+  <h2 id="contagem-titulo">Faltam para o Natal</h2>
+  <div class="contagem-relogio" id="contagem-relogio" role="timer">
+    <div><span id="c-dias">00</span><small>dias</small></div>
+    <div><span id="c-horas">00</span><small>horas</small></div>
+    <div><span id="c-minutos">00</span><small>minutos</small></div>
+    <div><span id="c-segundos">00</span><small>segundos</small></div>
+  </div>
+  <a href="#contato" class="btn-cta">Encomendar agora</a>
+</section>
+
+  <section class="sobre" id="sobre">
+    <div class="sobre-texto">
+      <h2>Um ateliê para adoçar a mesa e realçar o seu brilho</h2>
+      <p>O Aurora Ateliê reúne em um só lugar o que faz uma festa ficar completa: forminhas para os doces, lembrancinhas para os convidados e peças folheadas e semijoias para quem gosta de brilhar.</p>
+      <p>A Aurora Ateliê começou como uma loja pequena de bijuterias na região, onde fomos crescendo a nossa loja a cada </p>
+      <ul class="lista-check">
+        <li>Peças conferidas uma a uma antes de embalar</li>
+        <li>Pedidos personalizados em qualquer quantidade</li>
+        <li>Conversa direta pelo WhatsApp, do pedido à entrega</li>
+      </ul>
+    </div>
+  </section>
+
+  <main>
+    <section class="catalogo" id="produtos">
+      <h2 class="titulo-centro">Nossos produtos</h2>
+      <p class="subtitulo">Escolha uma linha ou veja tudo de uma vez.</p>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar produtos"></div>
+      <div id="lista-produtos"></div>
+    </section>
+  </main>
+
+  <section class="ocasioes" id="ocasioes">
+    <h2 class="titulo-centro">Para cada ocasião</h2>
+    <div class="ocasioes-grade">
+      <article><h3>Aniversários</h3><p>Forminhas e lembrancinhas combinando com o tema da festa.</p></article>
+      <article><h3>Casamentos</h3><p>Bem-casados bem apresentados e mimos para os convidados.</p></article>
+      <article><h3>Chá de bebê</h3><p>Kits delicados para receber família e amigos.</p></article>
+      <article><h3>Natal e fim de ano</h3><p>Dourados e detalhes especiais para as festas.</p></article>
+      <article><h3>Presentes</h3><p>Folheados e semijoias para presentear quem você ama.</p></article>
+      <article><h3>Para você</h3><p>Peças para usar no dia a dia e brilhar sem motivo.</p></article>
+    </div>
+  </section>
+
+  <section class="passos" id="encomendar">
+    <h2 class="titulo-centro">Como encomendar</h2>
+    <ol class="passos-lista">
+      <li><span>1</span><h3>Escolha os itens</h3><p>Veja os produtos e conte o que você procura.</p></li>
+      <li><span>2</span><h3>Combine os detalhes</h3><p>Definimos cores, quantidade, personalização e prazo.</p></li>
+      <li><span>3</span><h3>Confirme o pedido</h3><p>Você aprova o orçamento e a gente começa a preparar.</p></li>
+      <li><span>4</span><h3>Receba com carinho</h3><p>Tudo embalado e pronto para encantar.</p></li>
+    </ol>
+  </section>
+
+  <section class="depoimentos">
+    <h2 class="titulo-centro">Quem já levou para casa</h2>
+    <div class="depoimentos-grade">
+      <blockquote><p>[DEPOIMENTO DO CLIENTE]</p><cite>[Nome], [Cidade]</cite></blockquote>
+      <blockquote><p>[DEPOIMENTO DO CLIENTE]</p><cite>[Nome], [Cidade]</cite></blockquote>
+      <blockquote><p>[DEPOIMENTO DO CLIENTE]</p><cite>[Nome], [Cidade]</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="duvidas" id="duvidas">
+    <h2 class="titulo-centro">Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>Posso personalizar as lembrancinhas?</summary><p>Sim. Você escolhe cores, tema e quantidade, e combinamos os detalhes pelo WhatsApp.</p></details>
+      <details><summary>Existe quantidade mínima?</summary><p>Não. Não existe quantidade mínima</p></details>
+      <details><summary>Qual o prazo de entrega?</summary><p>Entre 3 a 5 dias</p></details>
+      <details><summary>Como faço o pagamento?</summary><p>Detalhes sobre pagamento no WhatsApp</p></details>
+      <details><summary>Vocês entregam ou posso retirar?</summary><p>Fazemos entregas</p></details>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="contato-texto">
+      <h2>Vamos planejar a sua festa?</h2>
+      <p>Conte o que você procura e receba um orçamento sem compromisso.</p>
+      <a id="btn-whatsapp" href="#" class="btn-cta" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+    <form id="form-contato" class="form">
+      <label>Nome<input type="text" id="f-nome" required></label>
+      <label>Telefone<input type="tel" id="f-tel"></label>
+      <label>O que você procura<textarea id="f-msg" rows="3" required></textarea></label>
+      <button type="submit" class="btn-cta">Enviar pelo WhatsApp</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="rodape-grade">
+      <div><h3>Aurora Ateliê</h3><p>Forminhas, lembrancinhas, folheados e semijoias.</p></div>
+      <div><h3>Páginas</h3><p><a href="#produtos">Produtos</a></p><p><a href="#ocasioes">Ocasiões</a></p><p><a href="#duvidas">Dúvidas</a></p></div>
+      <div><h3>Contato</h3><p>79-99999-9999</p><p>AuroaT@gmail.com</p><p>@Aurora_Atelie</p><p>Aracaju/SE</p></div>
+    </div>
+    <p class="direitos">Aurora Ateliê, 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
